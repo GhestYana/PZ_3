@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ddd.DomainTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-02-27T23:39:49" hostname="Yana-Lenovo" time="0.1">
+  <properties/>
+  <testcase name="testAddressToString()" classname="com.example.ddd.DomainTest" time="0.024"/>
+  <testcase name="testProductUpdatePriceBelowCostThrows()" classname="com.example.ddd.DomainTest" time="0.01"/>
+  <testcase name="testProductDetailsShortDescription()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testProductConstructorPriceBelowCostThrows()" classname="com.example.ddd.DomainTest" time="0.002"/>
+  <testcase name="testAddressValidation()" classname="com.example.ddd.DomainTest" time="0.003"/>
+  <testcase name="testOrderRemoveItem()" classname="com.example.ddd.DomainTest" time="0.003"/>
+  <testcase name="testOrderStatusChange()" classname="com.example.ddd.DomainTest" time="0.003"/>
+  <testcase name="testProductDetailsBlankNameThrows()" classname="com.example.ddd.DomainTest" time="0.004"/>
+  <testcase name="testOrderAddItemAndTotal()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testCustomerChangeAddressAllowedWhenNoActiveOrders()" classname="com.example.ddd.DomainTest" time="0.002"/>
+  <testcase name="testCustomerChangeAddressBlockedByActiveOrders()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testMoneyCurrencyMismatch()" classname="com.example.ddd.DomainTest" time="0.005"/>
+  <testcase name="testOrderRemoveItemAfterShippedThrows()" classname="com.example.ddd.DomainTest" time="0.004"/>
+  <testcase name="testMoneyAdd()" classname="com.example.ddd.DomainTest" time="0.003"/>
+  <testcase name="testOrderChangeShippingAddress()" classname="com.example.ddd.DomainTest" time="0.002"/>
+  <testcase name="testOrderStatusTransitions()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testCustomerHasActiveOrders()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testMoneySubtract()" classname="com.example.ddd.DomainTest" time="0.0"/>
+  <testcase name="testDimensionsAndVolume()" classname="com.example.ddd.DomainTest" time="0.001"/>
+  <testcase name="testProductStock()" classname="com.example.ddd.DomainTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
